@@ -1,0 +1,115 @@
+
+
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: bisque;
+
+}
+
+
+.img_logo{
+    height: 150px;
+    width: 150px;
+    margin: 10px;
+}
+
+nav{
+    background-color: rosybrown;
+    display: flex;
+    align-items: center;
+    /*per bloccare barra di navigazione in alto + fare in modo che ci segua: */
+    position: fixed;
+    width: 100%;
+    top: 0px;
+    
+}
+
+.link_nav{
+    
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+}
+
+header{
+    
+    background-image: linear-gradient(rgb(0,0,0),rgba(0,0,0,0.1),rgb(0,0,0)), url(./media/Farfalla_logo.jpeg);
+    background-position: center;
+    background-size: cover;
+    height: 1100px;
+    display: flex;
+    justify-content: center;
+    
+    
+}
+
+.testi_header{
+    text-align: center;
+    margin-top: 200px;
+    color: rgb(250, 235, 215);
+    
+    
+}
+
+button{
+    background-color: transparent;
+    height: 60px;
+    width: 120px;
+    border: 2px solid antiquewhite;
+    border-radius: 5px;
+    margin: 10px;
+    font-size: 15px;
+    color: antiquewhite;
+
+    
+
+}
+
+.box{
+    display: flex;
+    justify-content:space-around;
+    width: 1000px;
+    margin: 50px;
+    height: 200px;
+}
+
+.card{
+    
+    
+    border: 1px solid black;
+    border-radius: 10px;
+    height: 500px;
+    width: 300px;
+    margin: 30px;
+    box-shadow: 1px 2px 5px;
+    background-image: linear-gradient(rgba(250, 235, 215, 0.1), rgba(188, 143 ,143, 0.1), rgba(0, 0, 0, 0.1));
+    
+    
+}
+
+.img_card{
+    background-image: url(./media/Farfalla_logo.jpeg);
+    height: 200px;
+    width: 200px;
+    background-position: center;
+    background-size: cover;
+    margin: 50px;
+}
+h1{
+    color: white;
+}
+h2{
+    color: white;
+}
+
+h3{
+    margin-top: 1px;
+    color:whitesmoke;   
+}
+
+p{
+    color: whitesmoke;
+    margin: 10px;
+}
